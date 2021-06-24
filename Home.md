@@ -23,9 +23,9 @@ Getsey is a clone of an online shopping site Etsy, which enhances users to purch
 * Can select the rating of a product and automatically add onto counter of rating reviews
 
 
-## 6. Search
+## 6. Search (07/12/2021, 1 day)
 * User can search for any products from the site and if unavailable returns to main/index page
 
-## 7. Categories
+## 7. Categories (07/13/2021, 2 days)
 * Products get tagged with different categories
 * On Click of certain tag/category page displays product linked to that tag

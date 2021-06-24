@@ -1,4 +1,4 @@
-# MVP List
+# # MVP List
 Getsey is a clone of an online shopping site Etsy, which enhances users to purchase products of there choice and price range
 
 ##1. Hosting on Heroku (07/02/2021)

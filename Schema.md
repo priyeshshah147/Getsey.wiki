@@ -7,8 +7,8 @@
 | session_token | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* index on: email, unique: true
-* index on: session_token, unique: true
+* index on: `email, unique: true`
+* index on: `session_token, unique: true`
 
 
 # Product
@@ -22,7 +22,7 @@
 | price| integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* index on: seller_id, unique: true
+* index on: `seller_id, unique: true`
 
 # Shopping Cart
 | Column Name | Data Type | Details |

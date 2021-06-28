@@ -4,18 +4,18 @@
     users: {
       5: {
         id: 5,
-        first_name: James, 
-        email: james123@gmail.com
+        first_name: "James", 
+        email: "james123@gmail.com"
       },
       6: {
         id: 6,
-        first_name: John, 
-        email: john321@gmail.com
+        first_name: "John", 
+        email: "john321@gmail.com"
       },
       7: {
         id: 7, 
-        first_name: Susan,
-        email: susan@yahoo.com
+        first_name: "Susan",
+        email: "susan@yahoo.com"
       }
     },
     products:{

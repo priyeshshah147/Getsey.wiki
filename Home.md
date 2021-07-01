@@ -1,4 +1,4 @@
-* [MVP List]( https://github.com/priyeshshah147/Getsey/wiki/Backend-routes)
+* [MVP List]( https://github.com/priyeshshah147/Getsey/wiki/MVP-List)
 * [Schema](https://github.com/priyeshshah147/Getsey/wiki/Schema)
 * [Sample State](https://github.com/priyeshshah147/Getsey/wiki/Sample-State)
 * [Frontend routes](https://github.com/priyeshshah147/Getsey/wiki/Frontend-routes-and-components)

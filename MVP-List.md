@@ -5,24 +5,25 @@ Getsey is a clone of an online shopping site Etsy, which enhances users to purch
 
 ### 2. New account creation, login, and guest/demo login (07/03/2021, 2 days)
 * Allows user to signin, signout, signup
-* Sign in allow user to comment and add reviews
+* User can use demo to try this site
+* Sign in allow user to comment, reviews and add items to carts 
 
 ### 3. Product Listings (07/05/2021, 2 days)
-* Displays a range of  products that are on offer due to upcoming holiday/even
+* Displays product images and name
 * Displays products that popular for the period(month)
-* Displays price of every product
+* On click(image), displays price, reviews, description 
 
 ### 4. Shopping Cart(07/07/2021, 2days)
-* Displays products, quantity and total price of selected items
-* Allows user to edit or delete product from cart and automatically changes the price
-* Gives a checkout option to buy and clears session upon purchase
+* Displays products, quantity and total price of selected items of logged-in user
+* Allows logged-in user to add, edit or delete product from cart
 
 ### 5. Reviews(07/10/2021, 2 days)
-* Allows user to view, comment and/or reply comments (Can not delete other's comment)
-* Can select the rating of a product and automatically add onto counter of rating reviews
+* Allows logged-in user to add, update or delete their comments (Can not delete other's comment)
+* All reviews for every product are displayed
 
 ### 6. Search (07/12/2021, 2 day)
-* User can search for any products from the site and if unavailable returns to main/index page
+* User can search for any products from the site
+* If product unavailable returns an error indicating product not available(allows user to type in the search bar)
 
 ### 7. Categories 
 * Products get tagged with different categories

@@ -10,7 +10,6 @@ Getsey is a clone of an online shopping site Etsy, which enhances users to purch
 
 ### 3. Product Listings (07/05/2021, 2 days)
 * Displays product images and name
-* Displays products that popular based on sales for the period(month)
 * On click(image), displays price, reviews, description 
 * All users can view product listings
 
